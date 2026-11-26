@@ -309,34 +309,34 @@ packages:
     dependency: "direct main"
     description:
       name: df_log
-      sha256: "09fc58bda7b9c3d7e04c2c327d4c5b69187ccde91f0f4bfc0ce3289a6fd29803"
+      sha256: bb7da54a82a6e3fabc1440857576679e1048d7b16e0844636d2ee9fb175f11da
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.32"
+    version: "0.7.3"
   df_safer_dart:
     dependency: transitive
     description:
       name: df_safer_dart
-      sha256: df926ef31f16f751caa70d44c19f233b98a9bc1f3da44867897d2a806a02e2c9
+      sha256: "484fbea84d7d4d89c982ca1fb2eafb9aa808f16428ae1013965738800efb4d66"
       url: "https://pub.dev"
     source: hosted
-    version: "0.17.10"
+    version: "0.22.2"
   df_safer_dart_annotations:
     dependency: transitive
     description:
       name: df_safer_dart_annotations
-      sha256: e7484476cc8e29dfe9b319843fb2d587c5385a8956c073716cacfcfedf9155c6
+      sha256: "682eab46bbebb41f83968aa2bac2e9eb6f6faec8ca7cd8d2afe4306e3fb3bdf8"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.2"
+    version: "0.4.1"
   df_type:
     dependency: transitive
     description:
       name: df_type
-      sha256: ab3da91736d106264df283a91e8f0cc56372f55ff96f871062327971488ebb18
+      sha256: "72853bf431fe3b641d7be01b5a50585f029ad5754f758c3d481aee2cff4787ce"
       url: "https://pub.dev"
     source: hosted
-    version: "0.14.2"
+    version: "0.17.3"
   directed_graph:
     dependency: transitive
     description:

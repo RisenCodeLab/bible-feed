@@ -36,7 +36,7 @@ dependencies:
   collection: ^1.19.1
   dart_mappable: ^4.10.0
   dartx: ^1.2.0
-  df_log: ^0.3.27
+  df_log: ^0.7.3
   fluttertoast: ^10.0.0
   haptic_feedback: ^0.8.0
   injectable: ^3.0.0 # dependency injection
