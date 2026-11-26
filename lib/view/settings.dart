@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../model/catchup_setting.dart';
 import '../model/chapter_split_setting.dart';

@@ -1,8 +1,8 @@
 import 'package:bible_feed/manager/feeds_manager.dart';
 import 'package:bible_feed/view/app_base.dart';
 import 'package:bible_feed/view/feed.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:watch_it/watch_it.dart';
 
 void expectBookAndChapter(String expectedBookName, int expectedChapter) =>

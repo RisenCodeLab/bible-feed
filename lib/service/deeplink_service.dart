@@ -1,6 +1,6 @@
 import 'package:app_links/app_links.dart';
-import 'package:flutter/material.dart';
 import 'package:injectable/injectable.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'toast_service.dart';
 

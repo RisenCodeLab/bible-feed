@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:injectable/injectable.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'bible_reader_launch_manager.dart';
 import 'bible_reader_link_manager.dart';

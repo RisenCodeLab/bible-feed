@@ -1,5 +1,5 @@
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class UrlTemplate.byPlatform({required String android, required String iOS})
     extends DelegatingMap<TargetPlatform, String> {

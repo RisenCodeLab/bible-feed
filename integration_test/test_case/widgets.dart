@@ -7,9 +7,9 @@ import 'package:bible_feed/service/date_time_service.dart';
 import 'package:bible_feed/view/book_chapter_dialog.dart';
 import 'package:bible_feed/view/feed.dart' as view;
 import 'package:bible_feed/view/feeds.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:watch_it/watch_it.dart';
 
 import '_helper.dart';

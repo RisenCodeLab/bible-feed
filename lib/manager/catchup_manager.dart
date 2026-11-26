@@ -1,8 +1,8 @@
 import 'dart:math';
 
 import 'package:dartx/dartx.dart';
-import 'package:flutter/material.dart';
 import 'package:injectable/injectable.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../model/catchup_setting.dart';
 import '../model/virtual_all_done_date.dart';
