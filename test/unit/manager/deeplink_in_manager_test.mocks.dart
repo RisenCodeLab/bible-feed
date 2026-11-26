@@ -3,11 +3,10 @@
 // Do not manually edit this file.
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'dart:ui' as _i3;
-
 import 'package:bible_feed/manager/share_in_manager.dart' as _i4;
 import 'package:bible_feed/service/deeplink_service.dart' as _i2;
 import 'package:bible_feed/service/toast_service.dart' as _i5;
+import 'package:listen/src/listen.dart' as _i3;
 import 'package:mockito/mockito.dart' as _i1;
 
 // ignore_for_file: type=lint

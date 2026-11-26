@@ -4,13 +4,13 @@
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'dart:async' as _i3;
-import 'dart:ui' as _i6;
 
 import 'package:bible_feed/manager/debounce_manager.dart' as _i2;
 import 'package:bible_feed/model/chapter_split_setting.dart' as _i4;
 import 'package:bible_feed/service/platform_service.dart' as _i7;
 import 'package:bible_feed/service/url_launch_service.dart' as _i9;
 import 'package:flutter/foundation.dart' as _i8;
+import 'package:listen/src/listen.dart' as _i6;
 import 'package:mockito/mockito.dart' as _i1;
 import 'package:mockito/src/dummies.dart' as _i5;
 

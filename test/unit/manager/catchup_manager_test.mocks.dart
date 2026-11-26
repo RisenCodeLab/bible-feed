@@ -3,21 +3,22 @@
 // Do not manually edit this file.
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'dart:async' as _i16;
+import 'dart:async' as _i17;
 import 'dart:ui' as _i5;
 
 import 'package:bible_feed/manager/app_lifecycle_manager.dart' as _i4;
 import 'package:bible_feed/manager/feed_manager.dart' as _i8;
-import 'package:bible_feed/manager/feeds_advance_manager.dart' as _i11;
-import 'package:bible_feed/manager/feeds_manager.dart' as _i13;
-import 'package:bible_feed/manager/midnight_manager.dart' as _i14;
+import 'package:bible_feed/manager/feeds_advance_manager.dart' as _i12;
+import 'package:bible_feed/manager/feeds_manager.dart' as _i14;
+import 'package:bible_feed/manager/midnight_manager.dart' as _i15;
 import 'package:bible_feed/model/book.dart' as _i2;
 import 'package:bible_feed/model/feed.dart' as _i3;
-import 'package:bible_feed/model/feeds_advance_state.dart' as _i12;
+import 'package:bible_feed/model/feeds_advance_state.dart' as _i13;
 import 'package:bible_feed/model/priority.dart' as _i6;
 import 'package:bible_feed/model/reading_list.dart' as _i9;
 import 'package:bible_feed/service/date_time_service.dart' as _i7;
-import 'package:bible_feed/service/store_service.dart' as _i15;
+import 'package:bible_feed/service/store_service.dart' as _i16;
+import 'package:listen/src/listen.dart' as _i11;
 import 'package:mockito/mockito.dart' as _i1;
 import 'package:mockito/src/dummies.dart' as _i10;
 
@@ -170,13 +171,13 @@ class MockFeedManager extends _i1.Mock implements _i8.FeedManager {
   );
 
   @override
-  void addListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -198,7 +199,7 @@ class MockFeedManager extends _i1.Mock implements _i8.FeedManager {
 ///
 /// See the documentation for Mockito's code generation for more information.
 class MockFeedsAdvanceManager extends _i1.Mock
-    implements _i11.FeedsAdvanceManager {
+    implements _i12.FeedsAdvanceManager {
   @override
   bool get hasListeners => (super.noSuchMethod(
     Invocation.getter(#hasListeners),
@@ -207,27 +208,27 @@ class MockFeedsAdvanceManager extends _i1.Mock
   ) as bool);
 
   @override
-  _i12.FeedsAdvanceState advance() => (super.noSuchMethod(
+  _i13.FeedsAdvanceState advance() => (super.noSuchMethod(
     Invocation.method(#advance, []),
-    returnValue: _i12.FeedsAdvanceState.notAllRead,
-    returnValueForMissingStub: _i12.FeedsAdvanceState.notAllRead,
-  ) as _i12.FeedsAdvanceState);
+    returnValue: _i13.FeedsAdvanceState.notAllRead,
+    returnValueForMissingStub: _i13.FeedsAdvanceState.notAllRead,
+  ) as _i13.FeedsAdvanceState);
 
   @override
-  _i12.FeedsAdvanceState maybeAdvance() => (super.noSuchMethod(
+  _i13.FeedsAdvanceState maybeAdvance() => (super.noSuchMethod(
     Invocation.method(#maybeAdvance, []),
-    returnValue: _i12.FeedsAdvanceState.notAllRead,
-    returnValueForMissingStub: _i12.FeedsAdvanceState.notAllRead,
-  ) as _i12.FeedsAdvanceState);
+    returnValue: _i13.FeedsAdvanceState.notAllRead,
+    returnValueForMissingStub: _i13.FeedsAdvanceState.notAllRead,
+  ) as _i13.FeedsAdvanceState);
 
   @override
-  void addListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -248,7 +249,7 @@ class MockFeedsAdvanceManager extends _i1.Mock
 /// A class which mocks [FeedsManager].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockFeedsManager extends _i1.Mock implements _i13.FeedsManager {
+class MockFeedsManager extends _i1.Mock implements _i14.FeedsManager {
   @override
   bool get areChaptersRead => (super.noSuchMethod(
     Invocation.getter(#areChaptersRead),
@@ -278,13 +279,13 @@ class MockFeedsManager extends _i1.Mock implements _i13.FeedsManager {
   ) as bool);
 
   @override
-  void addListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -305,7 +306,7 @@ class MockFeedsManager extends _i1.Mock implements _i13.FeedsManager {
 /// A class which mocks [MidnightManager].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockMidnightManager extends _i1.Mock implements _i14.MidnightManager {
+class MockMidnightManager extends _i1.Mock implements _i15.MidnightManager {
   @override
   bool get hasListeners => (super.noSuchMethod(
     Invocation.getter(#hasListeners),
@@ -323,7 +324,7 @@ class MockMidnightManager extends _i1.Mock implements _i14.MidnightManager {
   );
 
   @override
-  void removeListener(_i5.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i11.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -344,7 +345,7 @@ class MockMidnightManager extends _i1.Mock implements _i14.MidnightManager {
 /// A class which mocks [StoreService].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockStoreService extends _i1.Mock implements _i15.StoreService {
+class MockStoreService extends _i1.Mock implements _i16.StoreService {
   @override
   T? get<T>(String? key) => (super.noSuchMethod(
     Invocation.method(#get, [key]),
@@ -352,9 +353,9 @@ class MockStoreService extends _i1.Mock implements _i15.StoreService {
   ) as T?);
 
   @override
-  _i16.Future<void> set<T>(String? key, T? value) => (super.noSuchMethod(
+  _i17.Future<void> set<T>(String? key, T? value) => (super.noSuchMethod(
     Invocation.method(#set, [key, value]),
-    returnValue: _i16.Future<void>.value(),
-    returnValueForMissingStub: _i16.Future<void>.value(),
-  ) as _i16.Future<void>);
+    returnValue: _i17.Future<void>.value(),
+    returnValueForMissingStub: _i17.Future<void>.value(),
+  ) as _i17.Future<void>);
 }

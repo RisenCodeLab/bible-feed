@@ -7,9 +7,10 @@ import 'dart:ui' as _i3;
 
 import 'package:bible_feed/manager/app_lifecycle_manager.dart' as _i2;
 import 'package:bible_feed/manager/feeds_advance_manager.dart' as _i5;
-import 'package:bible_feed/manager/midnight_manager.dart' as _i7;
+import 'package:bible_feed/manager/midnight_manager.dart' as _i8;
 import 'package:bible_feed/model/feeds_advance_state.dart' as _i6;
 import 'package:bible_feed/model/priority.dart' as _i4;
+import 'package:listen/src/listen.dart' as _i7;
 import 'package:mockito/mockito.dart' as _i1;
 
 // ignore_for_file: type=lint
@@ -76,13 +77,13 @@ class MockFeedsAdvanceManager extends _i1.Mock
   ) as _i6.FeedsAdvanceState);
 
   @override
-  void addListener(_i3.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i7.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i3.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i7.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -103,7 +104,7 @@ class MockFeedsAdvanceManager extends _i1.Mock
 /// A class which mocks [MidnightManager].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockMidnightManager extends _i1.Mock implements _i7.MidnightManager {
+class MockMidnightManager extends _i1.Mock implements _i8.MidnightManager {
   @override
   bool get hasListeners => (super.noSuchMethod(
     Invocation.getter(#hasListeners),
@@ -121,7 +122,7 @@ class MockMidnightManager extends _i1.Mock implements _i7.MidnightManager {
   );
 
   @override
-  void removeListener(_i3.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i7.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
