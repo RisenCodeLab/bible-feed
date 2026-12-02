@@ -9,11 +9,14 @@ core
 .atom/
 .buildlog/
 .history
+.nvim-session
+.opencode
 .svn/
 _coverage/
 _diagram/
 coverage/
 migrate_working_dir/
+mise.toml
 devtools_options.yaml
 
 # IntelliJ related
