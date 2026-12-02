@@ -2,16 +2,16 @@ import 'package:material_ui/material_ui.dart';
 import 'package:watch_it/watch_it.dart';
 
 import '../manager/haptic_manager.dart';
-import '_build_context_extension.dart';
 import 'app.dart';
 
 class AppBase extends StatelessWidget {
+  static const _cardSurfaceTint = Color(0xff6750a4);
   static const _lightPurple = Color(0xffbb86fc);
 
   @override
   build(context) {
     ThemeData theme(Brightness brightness) => .new(
-      cardTheme: .new(surfaceTintColor: context.colorScheme.surfaceTint),
+      cardTheme: const .new(surfaceTintColor: _cardSurfaceTint),
       colorScheme: .fromSeed(
         brightness: brightness,
         seedColor: _lightPurple,
