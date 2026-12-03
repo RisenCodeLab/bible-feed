@@ -6,7 +6,7 @@ enum BookKeyExternaliser(final List<String> externalBookKeys) {
   logos([..._ext2Keys]),
   oliveTree([..._ext0Keys, 'jn', 'jde', 'ss']),
   openBible([..._ext0Keys, '1jo', '2jo', '3jo', 'jug', 'joh', 'oba', 'pro', 'rut', 'son']),
-  osisParatext([..._ext2Keys, 'jol', 'nam', 'sng']);
+  usfm([..._ext2Keys, 'jol', 'nam', 'sng']);
 
   static const _ext0Keys = ['1ch', '2ch'];
   static const _ext1Keys = [..._ext0Keys, 'mrk', 'oba', 'pro'];

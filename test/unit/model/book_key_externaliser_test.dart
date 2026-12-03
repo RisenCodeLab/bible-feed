@@ -49,7 +49,7 @@ void main() {
     'rth': 'rut',
   });
 
-  runTest(BookKeyExternaliser.osisParatext, const {
+  runTest(BookKeyExternaliser.usfm, const {
     '1cr': '1ch',
     '2cr': '2ch',
     'eze': 'ezk',

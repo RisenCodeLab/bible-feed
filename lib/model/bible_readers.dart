@@ -93,7 +93,7 @@ abstract class BibleReadersModule {
       name: 'WeDevote',
       urlTemplate: .new('wdbible://bible/BOOK.CHAPTER'),
       certifiedPlatforms: const [.iOS], // not detected on android
-      bookKeyExternaliser: .osisParatext,
+      bookKeyExternaliser: .usfm,
       urlVersePath: '.VERSE',
     ),
     .new(
@@ -102,7 +102,7 @@ abstract class BibleReadersModule {
       name: 'YouVersion',
       urlTemplate: .new('youversion://bible?reference=BOOK.CHAPTER'),
       certifiedPlatforms: const [.android, .iOS],
-      bookKeyExternaliser: .osisParatext,
+      bookKeyExternaliser: .usfm,
       urlVersePath: '.VERSE',
     ),
   ];
