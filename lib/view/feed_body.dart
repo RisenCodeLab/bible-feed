@@ -28,13 +28,14 @@ class const FeedBody(final FeedManager feedManager) extends StatelessWidget {
       child: LayoutBuilder(
         builder: (_, BoxConstraints c) {
           final fontSize = (c.maxWidth < 300 || c.maxHeight < 80) ? 24.0 : 30.0;
-          final isVisible = c.maxHeight > 99;
+          final isTitleVisible = c.maxHeight > 99;
+          final progressBackgroundColor = isTitleVisible ? context.colorScheme.surface : Colors.transparent;
 
           return Column(
             mainAxisSize: .min,
             children: [
-              Visibility(visible: isVisible, child: FeedTitleBar(feedManager)),
-              LinearProgressIndicator(backgroundColor: context.colorScheme.surface, value: feedManager.progress),
+              Visibility(visible: isTitleVisible, child: FeedTitleBar(feedManager)),
+              LinearProgressIndicator(backgroundColor: progressBackgroundColor, value: feedManager.progress),
               DefaultTextStyle.merge(
                 style: .new(fontSize: fontSize),
                 child: FeedBookChapter(feedManager),
