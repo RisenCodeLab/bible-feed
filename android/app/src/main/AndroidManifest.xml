@@ -60,5 +60,6 @@
         <package android:name="biblereader.olivetree" />
         <package android:name="com.schwegelbin.openbible" />
         <package android:name="com.sirma.mobile.bible.android" />
+        <package android:name="dev.ethnos.bsb" />
     </queries>
 </manifest>

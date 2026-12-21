@@ -31,6 +31,15 @@ abstract class BibleReadersModule {
       // Not certified because deep links are not working: https://github.com/AndBible/and-bible/issues/3210
     ),
     .new(
+      key: .bereanStandardBibleApp,
+      type: .app,
+      name: 'Berean Standard Bible',
+      urlTemplate: .new('bsb://bible/BOOK/CHAPTER'),
+      certifiedPlatforms: const [.android, .iOS],
+      bookKeyExternaliser: .usfm,
+      urlVersePath: '/VERSE',
+    ),
+    .new(
       key: .blueLetterApp,
       type: .app,
       name: 'Blue Letter Bible',

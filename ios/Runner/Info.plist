@@ -36,6 +36,7 @@
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
 		<string>blb</string>
+		<string>bsb</string>
 		<string>https</string>
 		<string>logosref</string>
 		<string>olivetree</string>
