@@ -58,6 +58,7 @@ abstract class ChapterSplittersModule {
     const .new('mat', 26, [36]),
     const .new('mat', 27, [35]),
     const .new('neh', 7, [37]),
+    const .new('neh', 9, [22]),
     const .new('num', 1, [28]),
     const .new('num', 7, [48]),
     const .new('num', 14, [20]),
