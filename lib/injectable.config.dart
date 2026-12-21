@@ -180,6 +180,9 @@ extension GetItInjectableX on _i174.GetIt {
       () => _i602.StubHapticService(),
       registerFor: {_golden},
     );
+    gh.lazySingleton<_i716.FeedAdvanceManager>(
+      () => _i716.FeedAdvanceManager(gh<_i10.ChapterSplitManager>()),
+    );
     gh.lazySingleton<_i516.PlatformEventService>(
       () => _i115.StubPlatformEventService(),
       registerFor: {_golden},
@@ -212,9 +215,6 @@ extension GetItInjectableX on _i174.GetIt {
         gh<_i571.FeedStoreManager>(),
         gh<_i823.ReadingLists>(),
       ),
-    );
-    gh.lazySingleton<_i716.FeedAdvanceManager>(
-      () => _i716.FeedAdvanceManager(gh<_i10.ChapterSplitManager>()),
     );
     gh.lazySingleton<_i477.FeedsAdvanceManager>(
       () => _i477.FeedsAdvanceManager(

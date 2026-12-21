@@ -22,8 +22,8 @@ class BibleReaderLinkManager(
 
   void _loadState() {
     try {
-      final String? linkedReaderName = _storeService.get(_linkedBibleReaderStoreKey);
-      _linkedBibleReaderKey = BibleReaderKey.values.byName(linkedReaderName ?? BibleReaderKey.none.name);
+      final String? linkedReaderKeyName = _storeService.get(_linkedBibleReaderStoreKey);
+      _linkedBibleReaderKey = BibleReaderKey.values.byName(linkedReaderKeyName ?? BibleReaderKey.none.name);
       linkedBibleReader; // throws an exception if linkedBibleReader is invalid or uncertified
     } catch (_) {
       _linkedBibleReaderKey = .none;

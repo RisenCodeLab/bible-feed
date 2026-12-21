@@ -11,8 +11,8 @@ Future<void> main() async {
   await configureDependencies(environment: 'prod');
   runApp(AppBase());
 
-  final view = MediaQueryData.fromView(WidgetsBinding.instance.platformDispatcher.views.first);
-  Log.info('devicePixelRatio is ${view.devicePixelRatio}');
-  Log.info('Logical screen is ${view.size}');
-  Log.info('Physical screen is ${view.size * view.devicePixelRatio}');
+  final mediaQuery = MediaQueryData.fromView(WidgetsBinding.instance.platformDispatcher.views.first);
+  Log.info('devicePixelRatio is ${mediaQuery.devicePixelRatio}');
+  Log.info('Logical screen is ${mediaQuery.size}');
+  Log.info('Physical screen is ${mediaQuery.size * mediaQuery.devicePixelRatio}');
 }

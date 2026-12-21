@@ -42,8 +42,8 @@ class CatchupPopupManager(
   String get text {
     assert(_catchupManager.isBehind);
     final chaptersToRead = _catchupManager.chaptersToRead;
-    final daysBehind = "${_catchupManager.daysBehind} day${_catchupManager.daysBehind == 1 ? '' : 's'}";
-    final alert = "You have $chaptersToRead chapters to read today, because you are now $daysBehind behind.";
+    final daysBehindText = "${_catchupManager.daysBehind} day${_catchupManager.daysBehind == 1 ? '' : 's'}";
+    final alert = "You have $chaptersToRead chapters to read today, because you are now $daysBehindText behind.";
     final exhortation = 'Beloved, do not neglect to feed daily upon the word of God, for it is written...';
     return '$alert\n\n$exhortation';
   }
