@@ -23,8 +23,8 @@ lane :populate_changelog do
     changelog_path: '../changelog.md',
     section_identifier: "[#{$vname}]"
   )
-  file = "./metadata/android/en-gb/changelogs/#{$vcode}.txt"
-  file.open(file, 'w') do |f| f << changelog end
+  file = "./metadata/android/en-GB/changelogs/#{$vcode}.txt"
+  File.open(file, 'w') do |f| f << changelog end
 end
 
 desc "release android to github"
@@ -32,10 +32,10 @@ lane :release_to_github do
   rename_apk_for_upload
   set_github_release(
     repository_name: $repo_name,
-    api_token: env["github_token"],
+    api_token: ENV["github_token"],
     name: $vname,
     tag_name: $vname,
-    description: (file.read($vcode_file) rescue "no changelog provided"),
+    description: (File.read($vcode_file) rescue "no changelog provided"),
     commitish: "dev",
     upload_assets: [$apk_to_upload, "#{$apk_to_upload}.sha1"]
   )
