@@ -3,6 +3,22 @@
 All notable changes to this project are documented here.
 
 
+## [1.14.0] - 2026-12-21
+
+### Added
+- Berean Standard Bible reader
+- more chapter splits
+
+### Changed
+- always launch at verse 1 if split chapters is disabled
+- fix book key externalizer name to USFM
+- improve look when feed title bar is hidden
+- make surface tint colour more explicit
+- harden store service to handle nulls correctly
+- improve exception text
+- upgrade Flutter to 3.50 and Dart to 3.13
+
+
 ## [1.13.0] - 2026-09-29
 
 ### Added
